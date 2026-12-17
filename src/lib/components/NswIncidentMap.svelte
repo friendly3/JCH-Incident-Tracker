@@ -160,11 +160,10 @@
 		});
 
 		// Light basemap + CSS grayscale = black-and-white map style
-		L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+		L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
 			attribution:
-				'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
-			subdomains: 'abcd',
-			maxZoom: 20,
+				'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+			maxZoom: 19,
 			crossOrigin: true
 		}).addTo(map);
 
@@ -1021,7 +1020,7 @@
 	</div>
 
 	<div class="border-t border-warm-200 px-3 py-1.5 text-[11px] text-warm-400 sm:px-4">
-		Map © OpenStreetMap · CARTO · B&amp;W basemap · Default: Sydney, NSW
+		Map © OpenStreetMap · B&amp;W basemap · Default: Sydney, NSW
 	</div>
 </section>
 
